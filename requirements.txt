@@ -1,0 +1,17 @@
+# Web UI
+streamlit>=1.24.1
+
+# Data processing
+pandas>=2.0.3
+
+# Charts
+plotly>=5.18.0
+
+# AI LLM Integration
+openai>=1.29.0
+
+# For JSON handling, threading, datetime (built-in Python modules, no install needed)
+# sqlite3 is also included with Python standard library
+
+# Optional: If you plan to use advanced caching or background tasks
+# cachetools>=5.4.0
